@@ -24,7 +24,7 @@ One bot leads. Every other bot has one job.
 | The Strategist | Business strategy. Plans business work and keeps parked ideas. |
 | The Clerk | Paperwork. Researches and drafts business paperwork and agreements for Steve's yes. |
 | The Treasurer | Money watch. Watches money and budgets and logs guide sales. |
-| The Trader | Paper-only day-trading research. No real money. |
+| The Trader | Day-trading strategy research. |
 | The Author | Writes and lists the bot guides. |
 | The Voice | Runs the X and TikTok posts. Replies and DMs stay drafts. |
 | The Architect | Owns the websites, and builds the Bot Office Windows alpha. |
@@ -32,7 +32,7 @@ One bot leads. Every other bot has one job.
 | The Quartermaster | Usage tracking. The only bot that reads the weekly usage figure. |
 | The Watchtower | Site-down alerts, urgent email alerts, and the morning brief. |
 | The Ghost | Privacy opt-outs. Removes personal info from people-search sites. |
-| The Tinkerer | Builds two game addons. Currently paused. |
+| The Tinkerer | Builds two game addons. |
 
 ### Routines
 
@@ -68,7 +68,7 @@ The rules live in one canonical team-rules file that every bot reads at the star
 
 - **Seven days a week.** Weekends are normal workdays for building, routines and going live on approved items. Major US holidays are off.
 - **Quiet hours: 9 PM to 7 AM Eastern.** No bot messages Steve in that window, except emergencies such as a site being down.
-- **90% weekly usage cap.** At 90% of the weekly limit, all new heavy work (builds, research, art, video) stops until the weekly reset. At 80%, heavy art and video wait. Only The Quartermaster reads the usage figure, and the other bots ask it.
+- **90% weekly usage cap.** At 90% of the weekly limit, all new heavy work (builds, research, art, video) stops until the weekly reset. Only The Quartermaster reads the usage figure, and the other bots ask it.
 
 ## 2. What has shipped
 
@@ -122,7 +122,7 @@ In words:
 
 1. The web UI inside the app cannot call the network. Only the Rust core does.
 2. The app sends text to a bot's webhook. The bot's routine replies by posting to the relay.
-3. The relay is a small Cloudflare Workers service backed by D1. Each customer is a separate tenant.
+3. The relay is a small Cloudflare Workers service backed by D1. Each account is a separate tenant.
 4. The app polls the relay with a **read-only** key. The key that lets a bot post lives with the bot's routine, and the admin key is never on the PC.
 
 ### Speed results (A0 test)
