@@ -82,6 +82,8 @@ The rules live in one canonical team-rules file that every bot reads at the star
   | Bot Office Starter 3-Pack (first three short guides) | $6.99 |
   | Ten short guides, such as Your First Lead Bot, Approval Rules for a Bot Team, and Make Your Bot Usage Last the Week | $2.99 to $4.99 |
 
+- **[Vumdayen Setup Coach](https://x.ai/bot/xa7yFv_cKR1OiHpHf9pFs).** A free Grok Bot template that interviews a new user and recommends a first bot team, rules and connections. It points people to The Bot Office Playbook.
+
 - **Trevor Troll, picture books on Amazon.** Two 24-page illustrated paperbacks for ages 3 to 5, both published on Dec 1, 2026. The stories come from Steve's ideas and edits, and the text and pictures were made with AI. Both books were disclosed to Amazon as AI-generated.
   - [Trevor Troll Can't Sleep](https://www.amazon.com/dp/B0HTJC27BT)
   - [Trevor Troll and the Calf in the Woods](https://www.amazon.com/dp/B0HTJ6VSWG)
