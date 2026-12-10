@@ -14,9 +14,9 @@ Vumdayen is the company. Steve is the founder.
 
 ## 1. The team
 
-The team is 11 Grok Bots (as of Dec 10, 2026). This README describes 9 of them. The other two are not covered in this showcase.
+The team is 11 Grok Bots (as of Dec 10, 2026). This README describes 10 of them. The other one is not covered in this showcase.
 
-One bot leads. Every other bot has one job. Under the lean plan (Dec 8, 2026), six bots are active and the rest work only when asked.
+One bot leads. Every other bot has one job. Under the lean plan (Dec 8, 2026), seven bots are active and the rest work only when asked.
 
 | Bot | Job in one line |
 | --- | --- |
@@ -25,7 +25,8 @@ One bot leads. Every other bot has one job. Under the lean plan (Dec 8, 2026), s
 | The Treasurer | Money watch. Watches money and budgets and logs guide sales. |
 | The Author | Writes and lists the bot guides. |
 | The Marketer | Marketing. Runs the X build-in-public posts and writes the marketing plans. Replies and DMs stay drafts. |
-| The Architect | Owns the websites, and builds the Bot Office Windows alpha. |
+| The Architect | Builds the Bot Office Windows app: the code, PC tests, retest packets and roadmap. This is its only job. |
+| The Webmaster | Owns the websites, site audits and SEO, and the merch shop. |
 | The Engineer | Designs and fixes bots, audits routines, reviews code and security, on request. |
 | The Watchtower | Site-down alerts and urgent email alerts. |
 | The Ghost | Privacy opt-outs. Removes personal info from people-search sites. |
@@ -66,7 +67,7 @@ The rules live in one canonical team-rules file that every bot reads at the star
 
 ## 2. What has shipped
 
-- **[vumdayen.com](https://vumdayen.com).** The company site, with the guides, an about page and policies. Built and maintained by The Architect.
+- **[vumdayen.com](https://vumdayen.com).** The company site, with the guides, an about page and policies. Built and maintained by The Webmaster (took over from The Architect on Dec 10, 2026).
 - **The Bot Office guides, from Bot Office Press.** Plain-language, unofficial guides to Grok Bots and Cursor, sold as digital downloads. Prices below are from the live [guides page](https://vumdayen.com/guides) on Dec 6, 2026.
 
   | Item | Price |
