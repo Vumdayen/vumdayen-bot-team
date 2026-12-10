@@ -14,35 +14,29 @@ Vumdayen is the company. Steve is the founder.
 
 ## 1. The team
 
-The team is 15 Grok Bots, counted from the live team map. This README describes 13 of them. The other two are not covered in this showcase.
+The team is 11 Grok Bots (as of Dec 10, 2026). This README describes 9 of them. The other two are not covered in this showcase.
 
-One bot leads. Every other bot has one job.
+One bot leads. Every other bot has one job. Under the lean plan (Dec 8, 2026), six bots are active and the rest work only when asked.
 
 | Bot | Job in one line |
 | --- | --- |
-| Yasmin | Team lead. Routes the work, runs the quality check, sends the 8 AM update. |
-| The Strategist | Business strategy. Plans business work and keeps parked ideas. |
-| The Clerk | Paperwork. Researches and drafts business paperwork and agreements for Steve's yes. |
+| Yasmin | Team lead. Routes the work, runs the quality check, sends the 8 AM update, and owns business strategy. |
+| The Paralegal | Paperwork. Researches and drafts business paperwork and agreements for Steve's yes. Not a lawyer; on request. |
 | The Treasurer | Money watch. Watches money and budgets and logs guide sales. |
-| The Trader | Day-trading strategy research. |
 | The Author | Writes and lists the bot guides. |
-| The Voice | Runs the X and TikTok posts. Replies and DMs stay drafts. |
+| The Marketer | Marketing. Runs the X build-in-public posts and writes the marketing plans. Replies and DMs stay drafts. |
 | The Architect | Owns the websites, and builds the Bot Office Windows alpha. |
-| The Engineer | Designs bots, audits routines, reviews code and security. |
-| The Quartermaster | Usage tracking. The only bot that reads the weekly usage figure. |
-| The Watchtower | Site-down alerts, urgent email alerts, and the morning brief. |
+| The Engineer | Designs and fixes bots, audits routines, reviews code and security, on request. |
+| The Watchtower | Site-down alerts and urgent email alerts. |
 | The Ghost | Privacy opt-outs. Removes personal info from people-search sites. |
-| The Tinkerer | Builds two game addons. |
 
 ### Routines
 
 A routine is a saved prompt that a bot runs on a schedule or when it is triggered. A few examples of what runs on the schedule:
 
 - Yasmin: an 8 AM morning update, and one numbered list of every decision she made that day around 8:30 PM.
-- The Quartermaster: usage readings, and an alert check.
-- The Engineer: a daily backup and a weekly re-check of the team setup.
-- The Watchtower: a morning briefing, and a site and urgent-email check.
-- The Voice: a weekday X batch.
+- The Watchtower: a site and urgent-email check.
+- The Marketer: a daily 9 AM X batch.
 - The Treasurer: a daily charge-alert check.
 
 Routines are built to stay silent when there is nothing new.
@@ -68,7 +62,7 @@ The rules live in one canonical team-rules file that every bot reads at the star
 
 - **Seven days a week.** Weekends are normal workdays for building, routines and going live on approved items. Major US holidays are off.
 - **Quiet hours: 9 PM to 7 AM Eastern.** No bot messages Steve in that window, except emergencies such as a site being down.
-- **90% weekly usage cap.** At 90% of the weekly limit, all new heavy work (builds, research, art, video) stops until the weekly reset. Only The Quartermaster reads the usage figure, and the other bots ask it.
+- **90% weekly usage cap.** At 90% of the weekly limit, all new heavy work (builds, research, art, video) stops until the weekly reset. At 80%, heavy art and video wait. Only Yasmin reads the usage figure, and the other bots ask her.
 
 ## 2. What has shipped
 
